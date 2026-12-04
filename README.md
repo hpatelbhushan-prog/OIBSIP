@@ -1,10 +1,6 @@
 # OIBSIP – Data Science Internship Projects
 
-\<p align="center">
 
-&#x20; \<img src="[https://img.shields.io/badge/Internship-Oasis%20Infobyte-blue?style=for-the-badge](https://img.shields.io/badge/Internship-Oasis%20Infobyte-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Domain-Data%20Science-green?style=for-the-badge](https://img.shields.io/badge/Domain-Data%20Science-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge&logo=github](https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge\&logo=github)" />
-
-\</p>
 
 ## 📌 About This Repository
 
@@ -193,65 +189,6 @@ OIBSIP/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
-
-Follow these steps to run the projects on your local machine.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/hpatelbhushan-prog/OIBSIP.git
-```
-
-### Step 2: Navigate to the Repository
-
-```bash
-cd OIBSIP
-```
-
-### Step 3: Create a Virtual Environment (Optional)
-
-```bash
-python -m venv venv
-```
-
-Activate the environment:
-
-**Windows:**
-
-```bash
-venv\Scripts\activate
-```
-
-**Linux / macOS:**
-
-```bash
-source venv/bin/activate
-```
-
-### Step 4: Install Required Libraries
-
-```bash
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-```
-
-### Step 5: Open Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
-### Step 6: Run the Projects
-
-1. Open the required project folder.
-2. Locate its Jupyter Notebook (`.ipynb`) or Python script (`.py`).
-3. Make sure the required dataset is available.
-4. Execute the code cells or run the Python script.
-5. Observe the results, visualizations, and model predictions.
-
-**Note:** The exact execution command depends on the files included in each project folder.
-
----
 
 ## 🎯 Learning Outcomes
 
